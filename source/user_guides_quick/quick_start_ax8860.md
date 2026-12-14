@@ -192,3 +192,8 @@ root@xxx:/data/pulsar2-run-helper# python3 cli_classification.py --post_processi
 :::{note}
 Running a model on an `AX8860` board depends on the corresponding SDK, AXEngine runtime environment, and development-board image version. After compiling `compiled.axmodel`, use the target platform SDK documentation and {ref}`Advanced Model Deployment Guide <model_deploy_advanced>` to integrate it on the board.
 :::
+
+:::{hint}
+`AX8860` supports writing custom NPU kernels with `AXDSL`. For the AXDSL programming model, PYRUN simulation, operators, and complete examples, refer to the
+[AXDSL Community Tutorial (in Chinese)](https://axdsl-community-tutorial.readthedocs.io/zh-cn/latest/).
+:::

@@ -1,4 +1,4 @@
-# LLM Build (Compile)
+# LLM Build (AX650 / AX8850 / AX630C / AX637 · M57)
 
 **Supported platforms**
 
@@ -6,6 +6,14 @@
   \- SDK ≥ v3.6.2
 - AX630C
   \- SDK ≥ v3.0.0
+- AX637 / M57
+  \- Use `--chip LAMBERT` when compiling
+
+:::{note}
+- `AX615` does not support `llm_build2`.
+- `AX8860` does not require model compilation—models run out of the box. See {doc}`LLM Deployment (AX8860, SGLang) <llm_ax8860_sglang>`
+  and {doc}`LLM Deployment (AX8860, llama.cpp) <llm_ax8860_llamacpp>`.
+:::
 
 **Verified models**
 
@@ -27,7 +35,7 @@ The example model in this chapter is `Qwen3-0.6B`.
 
 **Version constraint**
 
-This document is written based on Pulsar2 version 6.0.
+This document uses Pulsar2 8.0 as an example.
 
 **LLM ModelZoo**
 
